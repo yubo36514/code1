@@ -20,6 +20,7 @@ print('='*50)
 print("当前工作目录：")
 print(os.getcwd())
 print('='*50)
+print("遍历当前工作目录：")
 # 遍历当前工作目录
 for root, dirs, files in os.walk(os.getcwd()):
     print("当前路径：", root)
